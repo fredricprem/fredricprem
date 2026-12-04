@@ -1,113 +1,90 @@
-<div align="center">
+# `FREDRIC PREM`
 
-# FREDRIC PREM
-
-### ENGINEERING · DATA · TECHNOLOGY
-
-<br>
-
-<img src="https://img.shields.io/badge/BUILDING-THE_FUTURE-00FF9C?style=flat-square&labelColor=101820" />
-<img src="https://img.shields.io/badge/MINDSET-ALWAYS_CURIOUS-00BFFF?style=flat-square&labelColor=101820" />
-<img src="https://img.shields.io/badge/FOCUS-TECHNOLOGY-9D7BFF?style=flat-square&labelColor=101820" />
-
-<br><br>
-
-**Engineering perspective. Analytical thinking. Technological innovation.**
-
-</div>
-
----
-
-### `01 — INTRODUCTION`
+### Engineering Mindset. Data-Driven Thinking. Technology.
 
 ```text
-NAME       : Fredric Prem
-BACKGROUND : Mechanical Engineering
-INTERESTS  : Data Analytics | Software | Technology
-MINDSET    : Learn → Experiment → Build → Improve
+┌──────────────────────────────────────────────────────┐
+│                                                      │
+│   USER       : FREDRICPREM                           │
+│   BACKGROUND : MECHANICAL ENGINEERING                │
+│   INTERESTS  : DATA | SOFTWARE | TECHNOLOGY           │
+│   STATUS     : ALWAYS LEARNING                       │
+│                                                      │
+└──────────────────────────────────────────────────────┘
 ```
 
-An engineering graduate passionate about exploring the intersection of engineering, data and technology.
-
-Currently expanding my knowledge in data analytics, programming and emerging technologies while building practical technical skills.
-
-I enjoy understanding systems, solving problems and exploring how technology can turn ideas into reality.
-
 ---
 
-### `02 — TECHNICAL INTERESTS`
+## `$ whoami`
 
-| DOMAIN | TECHNOLOGIES |
-|:---|:---|
-| Programming | Python |
-| Database | SQL, MySQL |
-| Analytics | Data Analytics, Data Science |
-| Intelligence | Artificial Intelligence, Machine Learning |
-| Development | Git, GitHub, VS Code |
-| Systems | Windows, Linux, macOS |
-| Engineering | Mechanical Systems, Hardware |
+I'm Fredric Prem, a Mechanical Engineering graduate passionate about technology, analytical thinking and innovation.
 
----
+My interests span across engineering, data analytics, computer systems and emerging technologies.
 
-### `03 — TECHNOLOGY STACK`
+I enjoy exploring how things work, solving technical problems and turning ideas into practical solutions.
 
-<div align="center">
+## `$ interests`
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+- ⚙️ Mechanical Engineering
+- 📊 Data Analytics & Data Science
+- 🐍 Python Programming
+- 🗄️ SQL & Database Management
+- 🤖 Artificial Intelligence
+- 💻 Computer Hardware & Operating Systems
+- 🎹 Music Technology & Audio Engineering
+- 🚀 Entrepreneurship & Innovation
 
-<br>
+## `$ tech_stack`
 
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" />
+**Programming & Data**
 
-</div>
+`Python` `SQL` `MySQL`
 
----
+**Development Tools**
 
-### `04 — CURRENT EXPLORATION`
+`Git` `GitHub` `VS Code`
+
+**Operating Systems**
+
+`Windows` `Linux` `macOS`
+
+## `$ current_focus`
 
 ```python
-class FredricPrem:
-
-    interests = [
+focus = {
+    "learning": [
+        "Python",
+        "SQL",
         "Data Analytics",
-        "Python & SQL",
-        "Artificial Intelligence",
+        "Artificial Intelligence"
+    ],
+    "exploring": [
         "Machine Learning",
-        "Software & Hardware",
-        "Engineering Innovation"
-    ]
-
-    objective = "Build meaningful technology solutions"
-
-    mindset = "Never stop learning"
+        "Software Development",
+        "Technology Innovation"
+    ],
+    "goal": "Build practical and meaningful solutions"
+}
 ```
 
+## `$ beyond_the_terminal`
+
+Technology is not my only interest.
+
+- Music production and keyboard performance.
+- Professional audio systems and sound engineering.
+- PC building, hardware and operating systems.
+- Mechanical engineering and technical innovation.
+- Business ideas and entrepreneurship.
+
+## `$ connect`
+
+**GitHub:** [github.com/fredricprem](https://github.com/fredricprem)
+
 ---
 
-### `05 — BEYOND TECHNOLOGY`
+```text
+           THINK  >  EXPLORE  >  BUILD  >  INNOVATE
 
-My curiosity extends beyond programming.
-
-- **Music Technology** — Keyboard, music production and audio engineering.
-- **Computer Systems** — Hardware, operating systems and troubleshooting.
-- **Engineering** — Mechanical systems and technical innovation.
-- **Entrepreneurship** — Turning ideas into meaningful projects.
-
----
-
-### `06 — GITHUB`
-
-<div align="center">
-
-<a href="https://github.com/fredricprem">
-<img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-00FF9C?style=for-the-badge&logo=github&logoColor=black" />
-</a>
-
-<br><br>
-
-**Think independently
+                 FREDRIC PREM | 2026
+```
